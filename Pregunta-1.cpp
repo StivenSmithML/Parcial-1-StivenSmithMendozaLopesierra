@@ -12,7 +12,17 @@
 #include<iostream>
 #include<conio.h>
 using namespace std;
-
+void mensaje(char *m, int *d, int n){
+	
+	char *p=m;
+	cout<<"El mensaje es: ";
+	
+	for(int i=0; i<n; i++)
+	{
+		p=p+*(d + i);
+		cout<<*p;
+	}
+}
 int main() {
 
     char mensajeCifrado[] = {
@@ -21,6 +31,7 @@ int main() {
         'b','c','d','f','g','h','j','k','l','m','n','p','q','r','s','t','v','w','x','y','z'
     };
     int decodificador[] = { 2,17,-19,2,48,-44,35,-34,35,-42,2,44,1,-41,-6,2,4,40,5};
-    //Seguir desde aqui el codigo a implementar
+    mensaje(mensajeCifrado, decodificador, 19);
+	_getch();
 	return 0;
 }
